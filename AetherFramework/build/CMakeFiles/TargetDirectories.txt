@@ -1,2 +1,3 @@
+/home/ranquine/Área de trabalho/AetherFramework/AetherFramework/build/CMakeFiles/AetherApp.dir
 /home/ranquine/Área de trabalho/AetherFramework/AetherFramework/build/CMakeFiles/edit_cache.dir
 /home/ranquine/Área de trabalho/AetherFramework/AetherFramework/build/CMakeFiles/rebuild_cache.dir

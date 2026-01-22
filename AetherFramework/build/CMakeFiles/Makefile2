@@ -63,7 +63,7 @@ CMAKE_BINARY_DIR = "/home/ranquine/Área de trabalho/AetherFramework/AetherFrame
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all:
+all: CMakeFiles/AetherApp.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -71,8 +71,34 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean:
+clean: CMakeFiles/AetherApp.dir/clean
 .PHONY : clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/AetherApp.dir
+
+# All Build rule for target.
+CMakeFiles/AetherApp.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="/home/ranquine/Área de trabalho/AetherFramework/AetherFramework/build/CMakeFiles" --progress-num=1,2,3 "Built target AetherApp"
+.PHONY : CMakeFiles/AetherApp.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/AetherApp.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/ranquine/Área de trabalho/AetherFramework/AetherFramework/build/CMakeFiles" 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/AetherApp.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/ranquine/Área de trabalho/AetherFramework/AetherFramework/build/CMakeFiles" 0
+.PHONY : CMakeFiles/AetherApp.dir/rule
+
+# Convenience name for target.
+AetherApp: CMakeFiles/AetherApp.dir/rule
+.PHONY : AetherApp
+
+# clean rule for target.
+CMakeFiles/AetherApp.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/clean
+.PHONY : CMakeFiles/AetherApp.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

@@ -116,6 +116,67 @@ depend:
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
+#=============================================================================
+# Target rules for targets named AetherApp
+
+# Build rule for target.
+AetherApp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 AetherApp
+.PHONY : AetherApp
+
+# fast build rule for target.
+AetherApp/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/build
+.PHONY : AetherApp/fast
+
+src/Analyzer.o: src/Analyzer.cpp.o
+.PHONY : src/Analyzer.o
+
+# target to build an object file
+src/Analyzer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/src/Analyzer.cpp.o
+.PHONY : src/Analyzer.cpp.o
+
+src/Analyzer.i: src/Analyzer.cpp.i
+.PHONY : src/Analyzer.i
+
+# target to preprocess a source file
+src/Analyzer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/src/Analyzer.cpp.i
+.PHONY : src/Analyzer.cpp.i
+
+src/Analyzer.s: src/Analyzer.cpp.s
+.PHONY : src/Analyzer.s
+
+# target to generate assembly for a file
+src/Analyzer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/src/Analyzer.cpp.s
+.PHONY : src/Analyzer.cpp.s
+
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AetherApp.dir/build.make CMakeFiles/AetherApp.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -124,6 +185,13 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... AetherApp"
+	@echo "... src/Analyzer.o"
+	@echo "... src/Analyzer.i"
+	@echo "... src/Analyzer.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 .PHONY : help
 
 
