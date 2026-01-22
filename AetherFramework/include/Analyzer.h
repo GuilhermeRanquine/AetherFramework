@@ -27,12 +27,14 @@ private:
     TTree* m_tree;
 
     // Variáveis para ler os dados do ATLAS (13 TeV)
-    // Usamos ponteiros para vetores pois o número de partículas varia por evento
+    // Vetores para propriedades das partículas (pt, eta, phi, E)
     std::vector<float>* m_lep_pt;
     std::vector<float>* m_lep_eta;
     std::vector<float>* m_lep_phi;
     std::vector<float>* m_lep_E;
-    std::vector<int>* m_lep_n;
+
+    // CORREÇÃO AQUI: Mudamos de vector<int>* para UInt_t (Inteiro sem sinal)
+    UInt_t m_lep_n; 
     
     // Histogramas
     TH1F* h_lep_pt;

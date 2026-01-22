@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 #include <chrono> //Performance measurement
-#include "Analyzer.h" 
+#include "Analyzer.h"
 
 int main(int argc, char* argv[]) {
     std::cout << "================================================" << std::endl;
@@ -11,8 +11,8 @@ int main(int argc, char* argv[]) {
 
     auto start_time = std::chrono::high_resolution_clock::now();
     
-    std::string input_path = "data/mc_361100.Wplusenu.exactly2lep.root";
-    std::string output_path = "output/results.root";
+    std::string input_path = "../data/mc_361100.Wplusenu.exactly2lep.root";
+    std::string output_path = "../output/results.root";
 
     std::cout << "[SYSTEM] Input: " << input_path << std::endl;
     std::cout << "[SYSTEM] Output: " << output_path << std::endl;

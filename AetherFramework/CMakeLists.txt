@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.0)
 project(AetherFramework)
+set(CMAKE_CXX_STANDARD 17) # Força o padrão C++17 compatível com o ROOT
 
 # 1. Encontrar o pacote ROOT instalado no sistema
 #    (Procura as ferramentas de leitura de arquivo, árvores e histogramas)
