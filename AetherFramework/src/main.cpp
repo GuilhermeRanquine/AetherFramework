@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 #include <chrono> //Performance measurement
-#include "include/Analyzer.h"
+#include "../include/Analyzer.h"
 
 int main(int argc, char* argv[]) {
     std::cout << "================================================" << std::endl;
