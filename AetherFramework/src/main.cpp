@@ -1,14 +1,16 @@
 #include <iostream>
 #include <string>
 #include <chrono> //Performance measurement
-#include "../include/Analyzer.h"
+#include "Analyzer.h" 
 
 int main(int argc, char* argv[]) {
     std::cout << "================================================" << std::endl;
     std::cout << "        AETHER FRAMEWORK - PHYSICS CORE"          << std::endl;
     std::cout << "================================================" << std::endl;
 
-    auto start = std::chrono::high_resolution_clock::now();
+
+    auto start_time = std::chrono::high_resolution_clock::now();
+    
     std::string input_path = "data/mc_361100.Wplusenu.exactly2lep.root";
     std::string output_path = "output/results.root";
 
@@ -25,7 +27,9 @@ int main(int argc, char* argv[]) {
         std::cerr << "\n[CRITICAL ERROR]: Exceção detectada: " << e.what() << std::endl;
         return 1;
     }
+
     auto end_time = std::chrono::high_resolution_clock::now();
+    
     std::chrono::duration<double> duration = end_time - start_time;
 
     std::cout << "================================================" << std::endl;
